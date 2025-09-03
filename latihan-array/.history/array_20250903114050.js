@@ -1,0 +1,16 @@
+// Array awal berisi nilai siswa
+let nilai = [75, 88, 92];
+
+
+//
+
+
+//
+
+
+
+//
+
+
+
+//

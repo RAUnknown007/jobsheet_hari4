@@ -1,0 +1,24 @@
+// Array awal berisi nilai siswa
+let nilai = [75, 88, 92];
+
+console.log("1. Nilai awal:");
+nilai.forEach((n, i) => {
+    console.log('Siswa ${i + 1} : ${n}');
+});
+console.log("");
+
+// Menambahkan nilai baru menggunakan push
+nilai.push(60);
+console.log("2. Setelah nilai 60 ditambahkan (push):");
+console.log(nilai);
+
+
+//
+
+
+
+//
+
+
+
+//

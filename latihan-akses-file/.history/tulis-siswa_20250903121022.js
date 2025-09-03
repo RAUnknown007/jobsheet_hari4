@@ -1,0 +1,12 @@
+const fs = require("fs");
+
+let siswa = [
+    {
+        nama: "Lily",
+        kelas: "Web",
+        nilai: [78, 92, 87],
+    },
+];
+
+// Menyimpan data ke file siswa.json
+fs.writeFileSy

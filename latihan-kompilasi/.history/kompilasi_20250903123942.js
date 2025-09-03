@@ -1,0 +1,11 @@
+let input = "lima"; // ubah menjadi 5 agar berhasil
+
+try {
+    let angka = parseInt(input);
+
+    if (isNaN(angka)) {
+        throw new Error("Input harus berupa angka!")
+    }
+} catch (e) {
+    
+}
